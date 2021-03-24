@@ -2,6 +2,12 @@ Welcome to the cookiecutter-go wiki!
 
 > 使用手册
 
+## User Manual: 
+
+- [x] https://github.com/better-go/cookiecutter-go/wiki/manual
+
+
+
 ## Development:
 
 
@@ -19,10 +25,6 @@ Welcome to the cookiecutter-go wiki!
 
 - https://github.com/better-go/cookiecutter-go/wiki/tool
 
-
-## User Manual: 
-
-- [x] https://github.com/better-go/cookiecutter-go/wiki/manual
 
 
 
