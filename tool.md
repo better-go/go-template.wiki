@@ -1,6 +1,15 @@
 # tools
 
-## grpc debug: 
+## Debug: 
 
-- https://github.com/uw-labs/bloomrpc
-- grpc 调试工具
+
+### HTTP:
+
+- [x] https://github.com/Kong/insomnia
+- [x] http debug tool
+
+
+### gRPC: 
+
+- [x] https://github.com/uw-labs/bloomrpc
+- [x] grpc 调试工具
