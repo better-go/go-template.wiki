@@ -10,14 +10,14 @@ Welcome to the cookiecutter-go wiki!
 
 ## manual: 
 
-- 
+- [x] https://github.com/better-go/cookiecutter-go/wiki/manual
 
 
 
 ## reference: 
 
 
-- 
+- [x] https://github.com/better-go/cookiecutter-go/wiki/reference
 
 
 
