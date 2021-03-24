@@ -5,17 +5,17 @@ Welcome to the cookiecutter-go wiki!
 ## Development:
 
 
-### Development Roadmap:
+### Roadmap:
 
 
 - [x] https://github.com/better-go/cookiecutter-go/projects/1
 
 
-### Development Setup: 
+### Setup: 
 
 - 
 
-### Development Tool:
+### Tool:
 
 - https://github.com/better-go/cookiecutter-go/wiki/tool
 
